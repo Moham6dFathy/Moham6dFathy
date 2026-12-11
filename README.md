@@ -6,8 +6,8 @@
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="3%"> Skills & Tools
 
 <div align="left">
+  
   ### Programming Languages
- 
 <div align="left" style="display: flex; flex-wrap: wrap; gap: .5rem">
   <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="CPP"/>
   <img src="https://skillicons.dev/icons?i=cs" height="40" alt="C#"/>
